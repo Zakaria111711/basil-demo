@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BASIL design tokens</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="tokens-preview.css">
+</head>
+<body class="tp">
+<header class="tp-head"><div class="tp-wrap">
+  <p class="tp-label">Design system / review page</p>
+  <h1 class="tp-title"><span lang="ar" dir="rtl" style="font-family:var(--font-ar-display)">بازيل</span> BASIL <span class="a">tokens</span></h1>
+  <p class="tp-lead">Light page, dark ink, one tomato accent. Every page of the template draws only from <code>tokens.css</code>; nothing on this page is hard-coded. Source: <code>references/food/ANALYSIS-LIGHT.md</code> section 5.</p>
+</div></header>
+
+<section class="tp-sec" id="colour"><div class="tp-wrap">
+  <h2 class="tp-h2">Colour</h2>
+  <div class="sw-row"><figure class="sw"><div class="sw-chip c-bg"></div><figcaption><strong>--bg</strong><span>#fefefe</span><span>page, white cards</span></figcaption></figure><figure class="sw"><div class="sw-chip c-soft"></div><figcaption><strong>--bg-soft</strong><span>#fff6ec</span><span>alternating sections</span></figcaption></figure><figure class="sw"><div class="sw-chip c-ink"></div><figcaption><strong>--ink</strong><span>#1a1410</span><span>headings, body, dark band, footer</span></figcaption></figure><figure class="sw"><div class="sw-chip c-accent"></div><figcaption><strong>--accent</strong><span>#cc3d12</span><span>the ONE accent: buttons, highlighted word, tabs, badges</span></figcaption></figure><figure class="sw"><div class="sw-chip c-tint"></div><figcaption><strong>--accent-tint</strong><span>#ffe9de</span><span>disc behind plates, pastel card</span></figcaption></figure><figure class="sw"><div class="sw-chip c-tint2"></div><figcaption><strong>--tint-2</strong><span>#fff1d6</span><span>second pastel (last)</span></figcaption></figure><figure class="sw"><div class="sw-chip c-muted"></div><figcaption><strong>--ink-muted</strong><span>ink at 62 %</span><span>secondary text, 5.1:1 on white</span></figcaption></figure><figure class="sw"><div class="sw-chip c-line"></div><figcaption><strong>--line-strong</strong><span>ink at 15 %</span><span>outline button border</span></figcaption></figure><figure class="sw"><div class="sw-chip c-hover"></div><figcaption><strong>--accent-hover</strong><span>accent + 12 % ink</span><span>button hover</span></figcaption></figure></div>
+  <p class="tp-note">One accent only. White text on the accent is 4.95:1. Accent-coloured text only at 24 px or larger (19 px bold). The dark band and the footer use <code>--ink</code> with <code>--bg</code> text.</p>
+  <div class="dark"><p>Dark band sample: --ink fill, --bg text at 72 %. One per page (offers) plus the footer.</p></div>
+</div></section>
+
+<section class="tp-sec tp-sec-soft" id="type"><div class="tp-wrap">
+  <h2 class="tp-h2">Type: four families</h2>
+  <div class="fam">
+    <div class="fam-card"><p class="tp-label">Arabic display / Cairo 800 + 700</p><p class="f-ard w800" lang="ar" dir="rtl">أكل غربي طازج</p><p class="f-ard w700" lang="ar" dir="rtl">برجر وبيتزا وباستا</p></div>
+    <div class="fam-card"><p class="tp-label">Arabic text / IBM Plex Sans Arabic 400 / 500 / 600</p><p class="f-art w400" lang="ar" dir="rtl">نخمّر العجينة كل صباح ونخبز البيتزا على الطلب.</p><p class="f-art w500" lang="ar" dir="rtl">أقل طلب 8$ والتوصيل مجاني فوق 15$.</p><p class="f-art w600" lang="ar" dir="rtl">مفتوح كل يوم حتى 1 بعد منتصف الليل.</p></div>
+    <div class="fam-card"><p class="tp-label">English display / Plus Jakarta Sans 800 + 700</p><p class="f-end w800">Western food, fresh</p><p class="f-end w700">Burgers, pizza, pasta</p></div>
+    <div class="fam-card"><p class="tp-label">English text / Inter 400 / 500 / 600</p><p class="f-ent w400">We prove the dough every morning and bake to order.</p><p class="f-ent w500">Minimum order $8, free delivery above $15.</p><p class="f-ent w600">Open every day until 01:00.</p></div>
+  </div>
+  <p class="tp-note">The highlighted word of a headline uses the same family and weight as the headline, only in the accent colour. No decorative or calligraphic face.</p>
+</div></section>
+
+<section class="tp-sec" id="scale"><div class="tp-wrap">
+  <h2 class="tp-h2">Type scale <span id="vw" class="tp-note"></span></h2>
+  <div class="sc" data-t="--fs-hero"><code>--fs-hero</code><div class="sc-ar s-hero" lang="ar" dir="rtl">الأكل الغربي<i></i></div><div class="sc-en s-hero">Western food</div></div><div class="sc" data-t="--fs-h2"><code>--fs-h2</code><div class="sc-ar s-h2" lang="ar" dir="rtl">المنيو<i></i></div><div class="sc-en s-h2">The menu</div></div><div class="sc" data-t="--fs-number"><code>--fs-number</code><div class="sc-ar s-num" lang="ar" dir="rtl">1200+<i></i></div><div class="sc-en s-num">1,200+</div></div><div class="sc" data-t="--fs-card-title"><code>--fs-card-title</code><div class="sc-ar s-ct" lang="ar" dir="rtl">برجر كلاسيك<i></i></div><div class="sc-en s-ct">Classic burger</div></div><div class="sc" data-t="--fs-lead"><code>--fs-lead</code><div class="sc-ar s-lead" lang="ar" dir="rtl">يوصلك خلال 30 إلى 40 دقيقة<i></i></div><div class="sc-en s-lead">Reaches you in 30 to 40 minutes</div></div><div class="sc" data-t="--fs-body"><code>--fs-body</code><div class="sc-ar s-body" lang="ar" dir="rtl">لحم بقري 150 غ، شيدر، خس، طماطم<i></i></div><div class="sc-en s-body">150 g beef, cheddar, lettuce, tomato</div></div><div class="sc" data-t="--fs-eyebrow"><code>--fs-eyebrow</code><div class="sc-ar s-eye" lang="ar" dir="rtl">الأكثر طلباً<i></i></div><div class="sc-en s-eye">Most ordered</div></div><div class="sc" data-t="--fs-small"><code>--fs-small</code><div class="sc-ar s-small" lang="ar" dir="rtl">أقل طلب للتوصيل 8$<i></i></div><div class="sc-en s-small">Minimum delivery order $8</div></div>
+  <p class="tp-note">Hero 88 px at 1440 and 44 px at 390; body never under 16 px, small never under 13 px. Arabic line-height 1.9, English 1.7.</p>
+</div></section>
+
+<section class="tp-sec tp-sec-soft" id="space"><div class="tp-wrap">
+  <h2 class="tp-h2">Spacing</h2>
+  <div class="sp"><div class="sp-row"><code>--sp-1</code><span class="sp-bar b1"></span></div><div class="sp-row"><code>--sp-2</code><span class="sp-bar b2"></span></div><div class="sp-row"><code>--sp-3</code><span class="sp-bar b3"></span></div><div class="sp-row"><code>--sp-4</code><span class="sp-bar b4"></span></div><div class="sp-row"><code>--sp-5</code><span class="sp-bar b5"></span></div><div class="sp-row"><code>--sp-6</code><span class="sp-bar b6"></span></div><div class="sp-row"><code>--sp-7</code><span class="sp-bar b7"></span></div><div class="sp-row"><code>--sp-8</code><span class="sp-bar b8"></span></div><div class="sp-row"><code>--sp-9</code><span class="sp-bar b9"></span></div><div class="sp-row"><code>--sp-10</code><span class="sp-bar b10"></span></div></div>
+  <p class="tp-note">Section padding <code>--section-y</code> 64 px on phones, 112 px on desktop; container 1200 px; gutter 24 / 40 px; card gap 24 px.</p>
+</div></section>
+
+<section class="tp-sec" id="shape"><div class="tp-wrap">
+  <h2 class="tp-h2">Shape, shadow, components</h2>
+  <div class="demo">
+    <div><p class="tp-label">Buttons radius 12, height 48 / 52</p><p style="display:flex;gap:var(--sp-3);flex-wrap:wrap;margin:0"><a class="btn btn-primary" href="#">Order on WhatsApp</a> <a class="btn btn-outline" href="#">See the menu</a></p></div>
+    <div><p class="tp-label">Category tabs radius 12, height 44</p><p style="display:flex;gap:var(--sp-2);flex-wrap:wrap;margin:0"><span class="tab tab-on">Burgers</span><span class="tab">Pizza</span><span class="tab">Pasta</span></p></div>
+    <div><p class="tp-label">Badge radius 8 / Add 40 / Cart 48</p><p style="display:flex;gap:var(--sp-3);align-items:center;margin:0"><span class="badge">Best seller</span><span class="add">+</span><span class="cart">3</span></p></div>
+  </div>
+  <div class="demo" style="margin-block-start:var(--sp-7)">
+    <div class="demo-card"><h3>Soft card, radius 20</h3><p>No border, large soft shadow. On hover it lifts 4 px and scales to 1.02 in 220 ms.</p></div>
+    <div class="shadows"><div class="shadow-box sh-card">--shadow-card</div><div class="shadow-box sh-hover">--shadow-hover</div><div class="shadow-box sh-plate">--shadow-plate</div></div>
+  </div>
+</div></section>
+
+<section class="tp-sec tp-sec-soft" id="motion"><div class="tp-wrap">
+  <h2 class="tp-h2">Motion</h2>
+  <ul class="motion">
+    <li><span>Hero orbit, inner / outer rail (opposite directions, plates counter-rotate)</span><span>40 s / 60 s linear</span></li>
+    <li><span>Reveal on scroll</span><span>600 ms, 24 px slide, stagger 80 ms</span></li>
+    <li><span>Card and tab hover</span><span>220 ms ease-out</span></li>
+    <li><span>Count-up</span><span>1400 ms</span></li>
+    <li><span>Cart counter pop</span><span>250 ms, scale 1.25</span></li>
+    <li><span>Reduced motion</span><span>everything stops</span></li>
+  </ul>
+</div></section>
+<script src="tokens-preview.js" defer></script>
+</body>
+</html>

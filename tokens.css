@@ -1,0 +1,195 @@
+/* ==========================================================================
+   BASIL | بازيل  -  design tokens (the ONLY file allowed to contain raw values)
+   Visual authority: references/food/ANALYSIS-LIGHT.md ("Rules for BASIL", section 5).
+   Every other CSS/HTML file uses var(--...) only. Check: node tools/tokens-lint.js restaurant-basil
+   Media queries cannot use variables, so the breakpoints live here as a note:
+     --bp-md = 48em (768px)   --bp-lg = 64em (1024px)   use @media (min-width: 48em) / (min-width: 64em)
+   ========================================================================== */
+
+:root {
+  /* ---- A. COLOUR: light page, dark ink, ONE warm accent (5.1) ---- */
+  --bg:          #fefefe;                 /* page */
+  --bg-soft:     #fff6ec;                 /* warm cream, alternating sections */
+  --ink:         #1a1410;                 /* headings and body */
+  --accent:      #cc3d12;                 /* tomato red-orange: the ONLY accent. white on it = 4.95:1 */
+  --accent-ink:  #ffffff;                 /* text on accent */
+  --accent-tint: #ffe9de;                 /* disc behind plates, pastel card fill */
+  --tint-2:      #fff1d6;                 /* second (and last) pastel */
+  --theme-color: #fefefe;                 /* <meta name="theme-color"> */
+
+  /* everything below is derived from the values above */
+  --ink-muted:   color-mix(in srgb, var(--ink) 62%, transparent);          /* >= 4.5:1 on --bg and --bg-soft */
+  --accent-hover: color-mix(in srgb, var(--accent) 88%, var(--ink));
+  --line:        color-mix(in srgb, var(--ink) 8%, transparent);           /* hairlines, orbit rails */
+  --line-strong: color-mix(in srgb, var(--ink) 15%, transparent);          /* outline button border */
+  --on-dark-muted: color-mix(in srgb, var(--bg) 72%, transparent);         /* text on the dark band / footer */
+  --on-dark-line:  color-mix(in srgb, var(--bg) 16%, transparent);
+  --focus-ring:  var(--accent);
+  --selection:   var(--accent-tint);
+
+  --shadow-card:  0 1rem 2.5rem color-mix(in srgb, var(--ink) 8%, transparent);
+  --shadow-hover: 0 1.375rem 3.125rem color-mix(in srgb, var(--ink) 14%, transparent);
+  --shadow-plate: 0 1.125rem 2.5rem color-mix(in srgb, var(--ink) 16%, transparent);
+  --shadow-fab:   0 0.5rem 1.25rem color-mix(in srgb, var(--ink) 24%, transparent);
+
+  /* ---- B. TYPOGRAPHY: 4 families (2 Arabic + 2 English), max 3 weights each. No decorative face ---- */
+  --font-ar-display: "Cairo", "IBM Plex Sans Arabic", sans-serif;            /* 700, 800 */
+  --font-ar-text:    "IBM Plex Sans Arabic", "Tajawal", sans-serif;           /* 400, 500, 600 */
+  --font-en-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;     /* 700, 800 */
+  --font-en-text:    "Inter", system-ui, sans-serif;                          /* 400, 500, 600 */
+
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-heavy:    800;
+
+  /* type scale, min..max by clamp (px at 390 -> 1440) */
+  --fs-hero:      clamp(2.75rem, 1.5rem + 5.2vw, 5.5rem);      /* 44 -> 88  hero headline */
+  --fs-h2:        clamp(1.75rem, 1.25rem + 2.1vw, 3rem);       /* 28 -> 48  section title */
+  --fs-number:    clamp(2.5rem, 1.6rem + 3.4vw, 4.5rem);       /* 40 -> 72  big number */
+  --fs-card-title: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);      /* 18 -> 24  */
+  --fs-lead:      clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem);  /* 17 -> 21  */
+  --fs-body:      clamp(1rem, 0.96rem + 0.2vw, 1.125rem);      /* 16 -> 18  */
+  --fs-eyebrow:   clamp(0.8125rem, 0.78rem + 0.1vw, 0.875rem); /* 13 -> 14  */
+  --fs-small:     clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem); /* 13 -> 14  never below 13 */
+  --fs-btn:       1rem;                                         /* 16 */
+  --fs-badge:     0.75rem;                                      /* 12 */
+  --fs-price:     clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+
+  --lh-display:   1.25;       /* Arabic default; English overrides below */
+  --lh-heading:   1.3;
+  --lh-body:      1.9;
+  --lh-small:     1.6;
+  --ls-display:   0;
+  --ls-eyebrow:   0;
+  --eyebrow-transform: none;
+  --measure:      38em;       /* paragraph max-width */
+
+  --font-display: var(--font-ar-display);
+  --font-text:    var(--font-ar-text);
+  --fw-display:   var(--fw-heavy);
+  --fw-display-2: var(--fw-bold);     /* second line of a two-weight headline */
+  --font-numeral: var(--font-en-display);   /* digits look the same in both languages */
+
+  /* ---- C. SPACING: one scale (4-point base) ---- */
+  --sp-1:  0.25rem;   /* 4  */
+  --sp-2:  0.5rem;    /* 8  */
+  --sp-3:  0.75rem;   /* 12 */
+  --sp-4:  1rem;      /* 16 */
+  --sp-5:  1.5rem;    /* 24 */
+  --sp-6:  2rem;      /* 32 */
+  --sp-7:  3rem;      /* 48 */
+  --sp-8:  4rem;      /* 64 */
+  --sp-9:  6rem;      /* 96 */
+  --sp-10: 7rem;      /* 112 */
+
+  --section-y:    clamp(4rem, 2.2rem + 7.2vw, 7rem);          /* 64 mobile -> 112 desktop, top and bottom */
+  --head-gap:     clamp(2rem, 1.4rem + 2vw, 3.5rem);          /* section heading block -> content */
+  --grid-gap:     var(--sp-5);                                 /* cards: 24 */
+  --col-gap:      clamp(2rem, 0.8rem + 4vw, 3rem);             /* columns: 32 -> 48 */
+  --container:    75rem;                                       /* 1200 */
+  --gutter:       clamp(1.5rem, 1.2rem + 1.2vw, 2.5rem);       /* page side padding: 24 -> 40 */
+  --nav-h:        4.5rem;
+  --tap-min:      2.75rem;                                     /* 44: minimum touch target */
+
+  /* ---- D. SHAPE: one shape per kind (5.5). No pills, no card borders ---- */
+  --radius-btn:   0.75rem;      /* 12 */
+  --radius-card:  1.25rem;      /* 20 */
+  --radius-badge: 0.5rem;       /* 8  */
+  --radius-round: 50%;
+  --border-outline: 1.5px solid var(--line-strong);
+
+  --btn-h:        3rem;         /* 48 mobile, 52 from 768px (below) */
+  --btn-px:       1.75rem;      /* 28 */
+  --btn-sm-h:     var(--tap-min);
+  --btn-sm-px:    var(--sp-4);
+  --btn-gap:      var(--sp-3);
+  --card-pad:     var(--sp-5);  /* 24 (20 on phones, below) */
+  --tab-h:        var(--tap-min);
+  --add-size:     2.5rem;       /* 40 "Add" button */
+  --cart-size:    3.5rem;       /* 56 cart button */
+  --cart-badge:   1.5rem;       /* 24 counter badge */
+  --cart-w:       26rem;        /* 416 cart side panel (desktop) */
+  --sheet-max-h:  85dvh;        /* cart bottom sheet (phones) */
+  --scrim:        color-mix(in srgb, var(--ink) 45%, transparent);
+  --cat-plate:    clamp(5.5rem, 3rem + 12vw, 14rem);   /* category plate on the menu */
+  --side-w:       18rem;        /* menu category side column */
+  --time-col:     5rem;         /* about: time column */
+  --hairline:     1px;
+  --safe-bottom:  env(safe-area-inset-bottom, 0px);   /* notch / home-indicator inset for the fixed buttons */
+  --wa-size:      3.5rem;
+  --wa-offset:    var(--sp-5);
+  --why-photo:    7.5rem;       /* 120 round photos, 160 from 768px */
+  --card-plate:   13rem;        /* 208 dish plate inside a card photo */
+  --why-photo-sm: 5rem;         /* 80 menu row photo on phones */
+
+  /* ---- E. PLATES and HERO ORBIT (5.6): sizes are % of the square orbit box, so it scales from 327px to 640px ---- */
+  --orbit-box:     min(100%, 40rem);
+  --rail-1:        58%;          /* inner rail diameter */
+  --rail-2:        94%;          /* outer rail diameter */
+  --plate-centre:  38%;
+  --plate-lg:      26%;
+  --plate-md:      20%;
+  --plate-sm:      15%;
+  --rail-dot:      0.375rem;     /* 6 */
+  --disc-size:     86%;          /* tint disc behind the plates */
+  --hero-min-h:    clamp(34rem, 28rem + 20vw, 51rem);
+  --ratio-card:    4 / 3;
+  --ratio-square:  1 / 1;
+  --map-h:         clamp(18rem, 12rem + 24vw, 26rem);
+  --pin-size:      1.125rem;     /* 18 */
+  --pin-ring:      0.5rem;
+  --offer-plate:   clamp(7rem, 5rem + 8vw, 10rem);
+  --stars-ls:      0.125em;
+  --num-col:       12rem;
+  --preview-plate: clamp(9rem, 6rem + 12vw, 15rem);   /* plates.html only */
+
+  /* ---- F. MOTION (transform and opacity only; reduced-motion stops all) ---- */
+  --ease-out:     cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-orbit:   linear;
+  --dur-fast:     160ms;
+  --dur-hover:    220ms;       /* card hover, tabs */
+  --dur-base:     320ms;
+  --dur-reveal:   600ms;
+  --dur-count:    1400ms;
+  --dur-pop:      250ms;       /* cart counter pop */
+  --dur-orbit-1:  40s;         /* inner rail */
+  --dur-orbit-2:  60s;         /* outer rail, opposite direction */
+  --reveal-shift: 1.5rem;      /* 24 */
+  --reveal-stagger: 80ms;
+  --lift-hover:   -0.25rem;    /* -4 */
+  --scale-hover:  1.02;
+  --scale-pop:    1.25;
+
+  --z-nav: 50;
+  --z-cart: 60;
+  --z-scrim: 64;
+  --z-panel: 65;
+  --z-fab: 70;
+}
+
+/* phones */
+@media (max-width: 47.99em) {
+  :root { --card-pad: var(--sp-4); --wa-size: 3rem; --wa-offset: var(--sp-4); }
+}
+@media (min-width: 48em) {
+  :root {
+    --btn-h: 3.25rem;           /* 52 */
+    --why-photo: 10rem;         /* 160 */
+  }
+}
+
+/* English pages: <html lang="en"> switches the fonts and the rhythm */
+:root:lang(en) {
+  --font-display: var(--font-en-display);
+  --font-text:    var(--font-en-text);
+  --lh-display:   1.1;
+  --lh-heading:   1.2;
+  --lh-body:      1.7;
+  --lh-small:     1.5;
+  --ls-display:   -0.02em;
+  --ls-eyebrow:   0.08em;
+  --eyebrow-transform: uppercase;
+  --fw-display:   var(--fw-heavy);
+}

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BASIL | Burgers, pizza and pasta in Aleppo</title>
+<meta name="description" content="BASIL in Furqan, Aleppo: burgers, pizza, pasta and crispy chicken. Delivery in 30 to 40 minutes. Order on WhatsApp.">
+<meta name="theme-color" content="#fefefe">
+<link rel="alternate" hreflang="ar" href="../index.html">
+<link rel="preload" href="../fonts/inter/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Cairo";font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/cairo/cairo-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F,U+2010-2011,U+25CC,U+060C,U+061B,U+061F}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/cairo/cairo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/cairo/cairo-arabic-800-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F,U+2010-2011,U+25CC,U+060C,U+061B,U+061F}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/cairo/cairo-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-sans-arabic/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F,U+2010-2011,U+25CC,U+060C,U+061B,U+061F}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/ibm-plex-sans-arabic/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/ibm-plex-sans-arabic/ibm-plex-sans-arabic-arabic-500-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F,U+2010-2011,U+25CC,U+060C,U+061B,U+061F}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/ibm-plex-sans-arabic/ibm-plex-sans-arabic-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/ibm-plex-sans-arabic/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F,U+2010-2011,U+25CC,U+060C,U+061B,U+061F}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/ibm-plex-sans-arabic/ibm-plex-sans-arabic-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/plus-jakarta-sans/plus-jakarta-sans-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/plus-jakarta-sans/plus-jakarta-sans-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/inter/inter-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/inter/inter-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/inter/inter-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-home lang-en">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" translate="no" href="index.html">BASIL</a>
+    <nav id="site-nav" class="nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-sm top-cta" href="https://wa.me/963900000000?text=Hello%20BASIL%2C%20I%20would%20like%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+    <a class="lang-switch" href="../index.html" hreflang="ar" lang="ar" aria-label="التبديل إلى العربية">ع</a>
+    <button class="burger" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-open="Open menu" data-close="Close menu"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1 class="h-hero">Western food, <span class="acc">fresh</span> at your door</h1>
+      <p class="lead">150 g burgers, thin-crust pizza and fresh pasta from our kitchen in Furqan. Order on WhatsApp and it reaches you in 30 to 40 minutes.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="https://wa.me/963900000000?text=Hello%20BASIL%2C%20I%20would%20like%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+        <a class="btn btn-outline" href="menu.html">See the menu</a>
+      </p>
+      <ul class="facts"><li><strong><bdi>30 to 40 min</bdi></strong><span>delivery time</span></li><li><strong><bdi>11:00 - 01:00</bdi></strong><span>Saturday to Thursday</span></li><li><strong><bdi>$8</bdi></strong><span>minimum for delivery</span></li></ul>
+    </div>
+    <div class="orbit" aria-hidden="true">
+      <span class="orbit-disc"></span>
+      <span class="rail rail-1"></span><span class="rail rail-2"></span>
+      <div class="ring ring-1"><span class="op op-lg" style="--a:200deg"><img src="../assets/plate-pizza-blue.webp" alt="Margherita pizza" width="480" height="480"></span><span class="op op-md" style="--a:20deg"><img src="../assets/plate-salad-bowl.webp" alt="Grilled chicken salad" width="480" height="480"></span></div>
+      <div class="ring ring-2"><span class="op op-lg" style="--a:290deg"><img src="../assets/plate-nuggets.webp" alt="Crispy chicken nuggets" width="480" height="480"></span><span class="op op-sm" style="--a:15deg"><img src="../assets/plate-pizza-blue.webp" alt="Margherita pizza" width="480" height="480"></span><span class="op op-md" style="--a:140deg"><img src="../assets/plate-burger-grey.webp" alt="Grilled burger with chips" width="480" height="480"></span><span class="op op-sm" style="--a:225deg"><img src="../assets/plate-pasta-penne.webp" alt="Penne in creamy tomato sauce" width="480" height="480"></span></div>
+      <span class="plate-centre"><img src="../assets/plate-burger-blue.webp" alt="Burger with fries and mayo" width="480" height="480" fetchpriority="high"></span>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="wrap">
+    <h2 class="h2 sec-head reveal">Why BASIL</h2>
+    <div class="why">
+      
+      <div class="why-item reveal">
+        <span class="why-photo"><img src="../assets/plate-pizza-blue.webp" alt="Margherita pizza" width="480" height="480" loading="lazy" decoding="async"></span>
+        <h3 class="card-title">Dough made today</h3>
+        <p class="prose">We prove the dough every morning and bake each pizza to order in a stone oven.</p>
+      </div>
+      
+      <div class="why-item reveal">
+        <span class="why-photo"><img src="../assets/plate-burger-blue.webp" alt="Burger with fries and mayo" width="480" height="480" loading="lazy" decoding="async"></span>
+        <h3 class="card-title">Fresh beef</h3>
+        <p class="prose">150 g burgers from beef we mince here every day, nothing added.</p>
+      </div>
+      
+      <div class="why-item reveal">
+        <span class="why-photo"><img src="../assets/plate-nuggets.webp" alt="Crispy chicken nuggets" width="480" height="480" loading="lazy" decoding="async"></span>
+        <h3 class="card-title">Arrives hot</h3>
+        <p class="prose">Every order goes in an insulated box, and we plan the route before the bike leaves.</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+<section class="sec sec-soft">
+  <div class="wrap">
+    <h2 class="h2 sec-head reveal">Most ordered</h2>
+    <div class="cards">
+      
+      <article class="card reveal">
+        <div class="card-photo"><img src="../assets/plate-burger-blue.webp" alt="Burger with fries and mayo" width="480" height="480" loading="lazy" decoding="async"><span class="badge">Best seller</span></div>
+        <div class="card-body">
+          <h3 class="card-title">Classic burger</h3>
+          <p class="prose">150 g beef, lettuce, tomato, onion, house sauce</p>
+          <p class="price"><bdi>$5</bdi></p>
+          <div class="add" data-id="classic"><button class="btn-add" type="button" data-add>Add</button></div>
+        </div>
+      </article>
+      
+      <article class="card reveal">
+        <div class="card-photo"><img src="../assets/plate-pizza-blue.webp" alt="Margherita pizza" width="480" height="480" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <h3 class="card-title">Margherita pizza</h3>
+          <p class="prose">Tomato sauce, mozzarella, basil</p>
+          <p class="price"><bdi>$5</bdi></p>
+          <div class="add" data-id="margherita"><button class="btn-add" type="button" data-add>Add</button></div>
+        </div>
+      </article>
+      
+      <article class="card reveal">
+        <div class="card-photo"><img src="../assets/plate-nuggets.webp" alt="Crispy chicken nuggets" width="480" height="480" loading="lazy" decoding="async"><span class="badge">New</span></div>
+        <div class="card-body">
+          <h3 class="card-title">Crispy, 5 pieces</h3>
+          <p class="prose">5 crispy chicken pieces, fries, coleslaw, garlic sauce</p>
+          <p class="price"><bdi>$7</bdi></p>
+          <div class="add" data-id="crispy-5"><button class="btn-add" type="button" data-add>Add</button></div>
+        </div>
+      </article>
+      
+      <article class="card reveal">
+        <div class="card-photo"><img src="../assets/plate-salad-bowl.webp" alt="Grilled chicken salad" width="480" height="480" loading="lazy" decoding="async"></div>
+        <div class="card-body">
+          <h3 class="card-title">Caesar salad</h3>
+          <p class="prose">Lettuce, grilled chicken, croutons, Parmesan, Caesar dressing</p>
+          <p class="price"><bdi>$5</bdi></p>
+          <div class="add" data-id="caesar"><button class="btn-add" type="button" data-add>Add</button></div>
+        </div>
+      </article>
+      
+    </div>
+    <p class="actions sec-foot reveal"><a class="btn btn-outline" href="menu.html">The full menu</a></p>
+  </div>
+</section>
+
+
+<section class="sec" id="menu-preview">
+  <div class="wrap">
+    <h2 class="h2 sec-head reveal">Menu</h2>
+    <div class="tabs reveal" role="tablist" aria-label="Menu categories">
+      <button class="tab" type="button" role="tab" id="tab-chicken" aria-controls="panel-chicken" aria-selected="true">Chicken meals</button><button class="tab" type="button" role="tab" id="tab-burgers" aria-controls="panel-burgers" aria-selected="false" tabindex="-1">Burgers</button><button class="tab" type="button" role="tab" id="tab-sandwiches" aria-controls="panel-sandwiches" aria-selected="false" tabindex="-1">Sandwiches</button><button class="tab" type="button" role="tab" id="tab-pasta" aria-controls="panel-pasta" aria-selected="false" tabindex="-1">Pasta</button><button class="tab" type="button" role="tab" id="tab-pizza" aria-controls="panel-pizza" aria-selected="false" tabindex="-1">Pizza</button><button class="tab" type="button" role="tab" id="tab-salads" aria-controls="panel-salads" aria-selected="false" tabindex="-1">Salads</button><button class="tab" type="button" role="tab" id="tab-starters" aria-controls="panel-starters" aria-selected="false" tabindex="-1">Starters</button><button class="tab" type="button" role="tab" id="tab-drinks" aria-controls="panel-drinks" aria-selected="false" tabindex="-1">Drinks and desserts</button>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-chicken" aria-labelledby="tab-chicken">
+      <span class="cat-plate"><img src="../assets/plate-nuggets.webp" alt="Crispy chicken nuggets" width="480" height="480"></span>
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Crispy, 3 pcs</h3><p class="prose">3 crispy chicken pieces, fries, coleslaw, garlic sauce</p></div>
+        <p class="price"><bdi>$5</bdi></p>
+        <div class="add" data-id="crispy-3"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Crispy, 5 pcs</h3><p class="prose">5 crispy chicken pieces, fries, coleslaw, garlic sauce</p></div>
+        <p class="price"><bdi>$7</bdi></p>
+        <div class="add" data-id="crispy-5"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Zinger meal</h3><p class="prose">Spicy crispy chicken breast, fries, coleslaw</p></div>
+        <p class="price"><bdi>$6</bdi></p>
+        <div class="add" data-id="zinger-meal"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-burgers" aria-labelledby="tab-burgers" hidden>
+      <span class="cat-plate"><img src="../assets/plate-burger-blue.webp" alt="Burger with fries and mayo" width="480" height="480"></span>
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Classic</h3><p class="prose">150 g beef, lettuce, tomato, onion, house sauce</p></div>
+        <p class="price"><bdi>$5</bdi></p>
+        <div class="add" data-id="classic"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Cheeseburger</h3><p class="prose">150 g beef, cheddar, pickles, house sauce</p></div>
+        <p class="price"><bdi>$5.50</bdi></p>
+        <div class="add" data-id="cheeseburger"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Double burger</h3><p class="prose">2 × 150 g beef, 2 cheddar, caramelised onion</p></div>
+        <p class="price"><bdi>$8</bdi></p>
+        <div class="add" data-id="double"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-sandwiches" aria-labelledby="tab-sandwiches" hidden>
+      <span class="cat-plate"><img src="../assets/plate-burger-grey.webp" alt="Grilled burger with chips" width="480" height="480"></span>
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Zinger</h3><p class="prose">Spicy crispy chicken, lettuce, mayo, soft roll</p></div>
+        <p class="price"><bdi>$3.50</bdi></p>
+        <div class="add" data-id="zinger"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Fajita</h3><p class="prose">Fajita chicken, peppers, onion, cheese, tortilla</p></div>
+        <p class="price"><bdi>$3.50</bdi></p>
+        <div class="add" data-id="fajita"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Chicken cheese</h3><p class="prose">Grilled chicken, mozzarella, mushrooms, sauce</p></div>
+        <p class="price"><bdi>$3.50</bdi></p>
+        <div class="add" data-id="chicken-cheese"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-pasta" aria-labelledby="tab-pasta" hidden>
+      <span class="cat-plate"><img src="../assets/plate-pasta-penne.webp" alt="Penne in tomato sauce" width="480" height="480"></span>
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Fettuccine Alfredo</h3><p class="prose">Cream, Parmesan, chicken, mushrooms</p></div>
+        <p class="price"><bdi>$6</bdi></p>
+        <div class="add" data-id="alfredo"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Penne arrabbiata</h3><p class="prose">Spicy tomato sauce, garlic, basil</p></div>
+        <p class="price"><bdi>$5</bdi></p>
+        <div class="add" data-id="arrabbiata"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Spaghetti Bolognese</h3><p class="prose">Minced beef, tomato sauce, Parmesan</p></div>
+        <p class="price"><bdi>$6</bdi></p>
+        <div class="add" data-id="bolognese"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-pizza" aria-labelledby="tab-pizza" hidden>
+      <span class="cat-plate"><img src="../assets/plate-pizza-blue.webp" alt="Margherita pizza" width="480" height="480"></span>
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Margherita</h3><p class="prose">Tomato sauce, mozzarella, basil</p></div>
+        <p class="price"><bdi>$5</bdi></p>
+        <div class="add" data-id="margherita"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Pepperoni</h3><p class="prose">Beef pepperoni, mozzarella</p></div>
+        <p class="price"><bdi>$7</bdi></p>
+        <div class="add" data-id="pepperoni"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Veggie</h3><p class="prose">Peppers, mushrooms, olives, corn, onion</p></div>
+        <p class="price"><bdi>$6</bdi></p>
+        <div class="add" data-id="veggie"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-salads" aria-labelledby="tab-salads" hidden>
+      <span class="cat-plate"><img src="../assets/plate-salad-bowl.webp" alt="Grilled chicken salad" width="480" height="480"></span>
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Caesar</h3><p class="prose">Lettuce, grilled chicken, croutons, Parmesan, Caesar dressing</p></div>
+        <p class="price"><bdi>$5</bdi></p>
+        <div class="add" data-id="caesar"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Greek</h3><p class="prose">Tomato, cucumber, peppers, olives, feta</p></div>
+        <p class="price"><bdi>$4.50</bdi></p>
+        <div class="add" data-id="greek"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Coleslaw</h3><p class="prose">Cabbage, carrot, mayo</p></div>
+        <p class="price"><bdi>$2</bdi></p>
+        <div class="add" data-id="coleslaw"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-starters" aria-labelledby="tab-starters" hidden>
+      <span class="cat-plate"><img src="../assets/plate-nuggets.webp" alt="Crispy chicken nuggets" width="480" height="480"></span>
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">French fries</h3><p class="prose">Medium plate, ketchup</p></div>
+        <p class="price"><bdi>$2</bdi></p>
+        <div class="add" data-id="fries"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Wedges</h3><p class="prose">Skin-on potato, spices, sauce</p></div>
+        <p class="price"><bdi>$2.50</bdi></p>
+        <div class="add" data-id="wedges"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Mozzarella sticks</h3><p class="prose">6 sticks, tomato sauce</p></div>
+        <p class="price"><bdi>$4</bdi></p>
+        <div class="add" data-id="mozzarella-sticks"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <div class="menu-cat panel" role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" hidden>
+      
+      <ul class="rows">
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Fresh juice</h3><p class="prose">Orange, lemon with mint, strawberry, cocktail</p></div>
+        <p class="price"><bdi>$2.50</bdi></p>
+        <div class="add" data-id="juice"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Milkshake</h3><p class="prose">Vanilla, chocolate, strawberry, Lotus</p></div>
+        <p class="price"><bdi>$3.50</bdi></p>
+        <div class="add" data-id="milkshake"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      <li class="row">
+        <div class="row-text"><h3 class="card-title">Virgin mojito</h3><p class="prose">Lemon, mint, soda (classic or strawberry)</p></div>
+        <p class="price"><bdi>$3</bdi></p>
+        <div class="add" data-id="mojito"><button class="btn-add" type="button" data-add>Add</button></div>
+      </li>
+      
+      </ul>
+    </div>
+    
+    <p class="actions sec-foot"><a class="btn btn-outline" href="menu.html">Full menu</a></p>
+  </div>
+</section>
+
+
+<section class="sec sec-soft" aria-labelledby="numbers-h">
+  <div class="wrap">
+    <h2 class="h2 sec-head reveal" id="numbers-h">BASIL in numbers</h2>
+    <ul class="numbers">
+      
+      <li class="num reveal"><strong class="num-v"><bdi dir="ltr"><span data-count="12000">12,000</span>+</bdi></strong><span class="num-l">orders delivered</span></li>
+      
+      <li class="num reveal"><strong class="num-v"><bdi dir="ltr"><span data-count="41">41</span></bdi></strong><span class="num-l">items on the menu</span></li>
+      
+      <li class="num reveal"><strong class="num-v"><bdi dir="ltr"><span data-count="7">7</span></bdi></strong><span class="num-l">years in Furqan</span></li>
+      
+    </ul>
+  </div>
+</section>
+
+
+<section class="sec band">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2 class="h2">Offers</h2><p class="lead">Offers run every day. The final price shows when you order.</p></div>
+    <div class="offers">
+      
+      <article class="card offer reveal">
+        <div class="offer-photo"><img src="../assets/plate-burger-grey.webp" alt="Grilled burger with chips" width="480" height="480" loading="lazy" decoding="async"><span class="badge">Save $1</span></div>
+        <div class="offer-body">
+          <h3 class="card-title">Burger combo</h3>
+          <p class="prose">Cheeseburger (150 g beef, with fries) and a milkshake.</p>
+          <p class="offer-price"><span class="price"><bdi>$8</bdi></span><s class="small"><bdi>$9</bdi></s></p>
+          <a class="btn btn-primary btn-sm" href="https://wa.me/963900000000?text=Hello%20BASIL%2C%20I%20would%20like%20the%20burger%20combo%20offer" target="_blank" rel="noopener">Order on WhatsApp</a>
+        </div>
+      </article>
+      
+      <article class="card offer reveal">
+        <div class="offer-photo"><img src="../assets/plate-pizza-blue.webp" alt="Margherita pizza" width="480" height="480" loading="lazy" decoding="async"><span class="badge">Save $4.50</span></div>
+        <div class="offer-body">
+          <h3 class="card-title">Family offer</h3>
+          <p class="prose">Margherita and BBQ chicken pizzas (30 cm), chicken fingers and 4 juices. Feeds 4.</p>
+          <p class="offer-price"><span class="price"><bdi>$22</bdi></span><s class="small"><bdi>$26.50</bdi></s></p>
+          <a class="btn btn-primary btn-sm" href="https://wa.me/963900000000?text=Hello%20BASIL%2C%20I%20would%20like%20the%20family%20offer" target="_blank" rel="noopener">Order on WhatsApp</a>
+        </div>
+      </article>
+      
+    </div>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="wrap">
+    <h2 class="h2 sec-head reveal">What guests say</h2>
+    <div class="reviews">
+      
+      <figure class="card card-soft review reveal">
+        <p class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></p>
+        <blockquote class="rev-text">Ordered a burger at 9, it came in 35 minutes and was still hot. Fries were crisp.</blockquote>
+        <figcaption class="small"><strong>Mohammed H.</strong>, Furqan</figcaption>
+      </figure>
+      
+      <figure class="card card-soft review reveal">
+        <p class="stars" role="img" aria-label="5 out of 5"><span aria-hidden="true">★★★★★</span></p>
+        <blockquote class="rev-text">Thin pizza base, crisp underneath. We took the family offer and it fed four.</blockquote>
+        <figcaption class="small"><strong>Rana K.</strong>, Aziziyeh</figcaption>
+      </figure>
+      
+      <figure class="card card-soft review reveal">
+        <p class="stars" role="img" aria-label="4 out of 5"><span aria-hidden="true">★★★★☆</span></p>
+        <blockquote class="rev-text">The Caesar is big with proper grilled chicken. Could use more dressing, but I ordered it twice this week.</blockquote>
+        <figcaption class="small"><strong>Ahmad S.</strong>, Jamiliyeh</figcaption>
+      </figure>
+      
+    </div>
+  </div>
+</section>
+
+
+<section class="sec sec-soft">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2 class="h2">Ordering and delivery</h2><p class="lead">Pick from the menu, send the order on WhatsApp, and we confirm the time.</p></div>
+    <div class="feats">
+      
+      <div class="card feat reveal">
+        <p class="feat-v">3 areas</p>
+        <h3 class="card-title">Delivery areas</h3>
+        <p class="prose">Furqan, Aziziyeh and Jamiliyeh. Live somewhere else? Ask us on WhatsApp.</p>
+      </div>
+      
+      <div class="card feat reveal">
+        <p class="feat-v">30 to 40 min</p>
+        <h3 class="card-title">Delivery time</h3>
+        <p class="prose">From the moment we confirm. Between 8 and 10 pm it can take 10 minutes longer.</p>
+      </div>
+      
+      <div class="card feat reveal">
+        <p class="feat-v">$8</p>
+        <h3 class="card-title">Minimum and fee</h3>
+        <p class="prose">Delivery costs $1.50, and it is free when the order is above $15.</p>
+      </div>
+      
+    </div>
+    <p class="actions sec-foot reveal"><a class="btn btn-primary" href="https://wa.me/963900000000?text=Hello%20BASIL%2C%20I%20would%20like%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a></p>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="wrap visit">
+    <div class="visit-info reveal">
+      <h2 class="h2">Where we are</h2>
+      <h3 class="vh">Opening hours</h3>
+      <ul class="hours"><li><span>Saturday to Thursday</span><bdi dir="ltr">11:00 - 01:00</bdi></li><li><span>Friday</span><bdi dir="ltr">13:00 - 01:00</bdi></li></ul>
+      <h3 class="vh">Address</h3>
+      <p class="prose">Aleppo, Furqan, King Faisal Street</p>
+      <h3 class="vh">Phone</h3>
+      <p class="prose"><a href="tel:+963210000000"><bdi dir="ltr">+963 21 000 0000</bdi></a></p>
+    </div>
+    <div class="map reveal">
+      <a class="map-img" href="https://www.google.com/maps/search/?api=1&amp;query=36.2150,37.1300" target="_blank" rel="noopener" aria-label="Open in Google Maps"><img src="../assets/map.webp" alt="Map showing BASIL in Furqan, Aleppo" width="800" height="640" loading="lazy" decoding="async"><span class="pin" aria-hidden="true"></span></a>
+      <p class="actions"><a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=36.2150,37.1300" target="_blank" rel="noopener">Open in Google Maps</a></p>
+      <p class="small"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map © OpenStreetMap contributors</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" translate="no" href="index.html">BASIL</a>
+      <p>Delivery kitchen in Aleppo, from Furqan</p>
+    </div>
+    <div>
+      <h2 class="foot-h">Explore</h2>
+      <ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h2 class="foot-h">Visit</h2>
+      <ul><li>Aleppo, Furqan, King Faisal Street</li><li>Saturday to Thursday: <bdi dir="ltr">11:00 - 01:00</bdi></li><li>Friday: <bdi dir="ltr">13:00 - 01:00</bdi></li></ul>
+    </div>
+    <div>
+      <h2 class="foot-h">Contact</h2>
+      <ul>
+        <li><a href="tel:+963210000000"><bdi dir="ltr">+963 21 000 0000</bdi></a></li>
+        <li><a href="https://wa.me/963900000000?text=Hello%20BASIL%2C%20I%20would%20like%20to%20order" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://instagram.com/basil.demo" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 BASIL. Demo website for presentation only. Names and numbers are made up.</p>
+    <a class="lang-switch" href="../index.html" hreflang="ar" lang="ar" aria-label="التبديل إلى العربية">العربية</a>
+  </div>
+</footer>
+
+<script type="application/json" id="cart-data">{"lang":"en","wa":"963900000000","ui":{"add":"Add","open":"Cart","close":"Close cart","title":"Your order","empty":"Your cart is empty. Pick something from the menu.","total":"Total","order":"Order","remove":"Remove","inc":"More","dec":"Fewer","qty":"Quantity","clear":"Clear cart","added":"Added to cart","min_hint":"Minimum for delivery is $8. Below that you can pick up from us.","free_hint":"Delivery is $1.50, free above $15.","msg_head":"Hello BASIL, I would like to order:","msg_total":"Total","msg_note":"(delivery fee not included)","msg_free":"(free delivery)","fee_hint":"Delivery is $1.50, free above $15.","free_now":"Delivery is free on this order.","free_from":15,"min_order":8,"currency_ar":"$","currency_en":"$"},"items":[{"id":"crispy-3","n":"Crispy, 3 pcs","c":"Chicken meals","p":5},{"id":"crispy-5","n":"Crispy, 5 pcs","c":"Chicken meals","p":7},{"id":"zinger-meal","n":"Zinger meal","c":"Chicken meals","p":6},{"id":"cordon-bleu","n":"Cordon bleu","c":"Chicken meals","p":8},{"id":"escalope","n":"Escalope","c":"Chicken meals","p":7},{"id":"chicken-fajita","n":"Chicken fajita","c":"Chicken meals","p":7},{"id":"creamy-mushroom","n":"Creamy mushroom chicken","c":"Chicken meals","p":8},{"id":"classic","n":"Classic","c":"Burgers","p":5},{"id":"cheeseburger","n":"Cheeseburger","c":"Burgers","p":5.5},{"id":"double","n":"Double burger","c":"Burgers","p":8},{"id":"mushroom-swiss","n":"Mushroom Swiss","c":"Burgers","p":7},{"id":"crispy-burger","n":"Crispy burger","c":"Burgers","p":5.5},{"id":"zinger","n":"Zinger","c":"Sandwiches","p":3.5},{"id":"fajita","n":"Fajita","c":"Sandwiches","p":3.5},{"id":"chicken-cheese","n":"Chicken cheese","c":"Sandwiches","p":3.5},{"id":"supreme","n":"Supreme","c":"Sandwiches","p":4},{"id":"shawarma-franji","n":"Shawarma franji","c":"Sandwiches","p":3},{"id":"alfredo","n":"Fettuccine Alfredo","c":"Pasta","p":6},{"id":"arrabbiata","n":"Penne arrabbiata","c":"Pasta","p":5},{"id":"bolognese","n":"Spaghetti Bolognese","c":"Pasta","p":6},{"id":"lasagna","n":"Lasagna","c":"Pasta","p":7},{"id":"macaroni","n":"Macaroni béchamel","c":"Pasta","p":5},{"id":"margherita","n":"Margherita","c":"Pizza","p":5},{"id":"pepperoni","n":"Pepperoni","c":"Pizza","p":7},{"id":"veggie","n":"Veggie","c":"Pizza","p":6},{"id":"bbq-chicken","n":"BBQ chicken","c":"Pizza","p":7},{"id":"four-cheese","n":"Four cheese","c":"Pizza","p":7},{"id":"caesar","n":"Caesar","c":"Salads","p":5},{"id":"greek","n":"Greek","c":"Salads","p":4.5},{"id":"coleslaw","n":"Coleslaw","c":"Salads","p":2},{"id":"fries","n":"French fries","c":"Starters","p":2},{"id":"wedges","n":"Wedges","c":"Starters","p":2.5},{"id":"mozzarella-sticks","n":"Mozzarella sticks","c":"Starters","p":4},{"id":"chicken-fingers","n":"Chicken fingers","c":"Starters","p":4.5},{"id":"onion-rings","n":"Onion rings","c":"Starters","p":3},{"id":"juice","n":"Fresh juice","c":"Drinks and desserts","p":2.5},{"id":"milkshake","n":"Milkshake","c":"Drinks and desserts","p":3.5},{"id":"mojito","n":"Virgin mojito","c":"Drinks and desserts","p":3},{"id":"cheesecake","n":"Cheesecake","c":"Drinks and desserts","p":4},{"id":"brownies","n":"Brownies","c":"Drinks and desserts","p":3.5},{"id":"lotus-cake","n":"Lotus cake","c":"Drinks and desserts","p":4}]}</script>
+<button class="cart-fab" id="cart-open" type="button" aria-haspopup="dialog" aria-controls="cart-panel" aria-label="Cart">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5.5 8.5h13l-1 11h-11zM9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+  <span class="cart-count" hidden>0</span>
+</button>
+<div class="cart-scrim" id="cart-scrim"></div>
+<aside class="cart" id="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-h" inert>
+  <div class="cart-head">
+    <h2 class="card-title" id="cart-h">Your order</h2>
+    <button class="cart-x" type="button" id="cart-close" aria-label="Close cart"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="cart-empty prose">Your cart is empty. Pick something from the menu.</p>
+  <ul class="cart-list" id="cart-list"></ul>
+  <div class="cart-foot">
+    <p class="cart-sum"><span>Total</span><strong class="price" id="cart-total"><bdi>0</bdi></strong></p>
+    <p class="small cart-hint" id="cart-hint"></p>
+    <a class="btn btn-primary" id="cart-order" href="https://wa.me/963900000000?text=Hello%20BASIL%2C%20I%20would%20like%20to%20order" target="_blank" rel="noopener">Order</a>
+    <button class="cart-clear small" type="button" id="cart-clear">Clear cart</button>
+  </div>
+</aside>
+<p class="sr" id="cart-live" role="status" aria-live="polite"></p>
+
+
+<a class="wa-fab" href="https://wa.me/963900000000" target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3.500a12.400 12.400 0 0 0-10.600 18.800L3.600 28.500l6.400-1.700A12.400 12.400 0 1 0 16 3.500zm0 2.300a10.100 10.100 0 1 1-5.400 18.600l-.4-.2-3.800 1 1-3.700-.3-.4A10.100 10.100 0 0 1 16 5.800zm-4 4.700c-.4 0-1 .2-1.400.7-.5.600-1.200 1.500-1.200 3 0 2.600 2.800 6.300 6.700 8 2.200 1 3.800.9 4.900.6 1.100-.3 2.300-1.300 2.500-2.500.1-.5.1-.9 0-1l-3-1.500c-.4-.2-.8-.1-1 .2l-.9 1.100c-.3.300-.6.400-.9.200-1.400-.6-3.100-2.200-3.900-3.700-.2-.4-.1-.7.100-.9l.8-1c.3-.3.300-.6.200-.9l-1.300-3c-.2-.4-.4-.4-.6-.4z"/></svg></a>
+<script src="../script.js" defer></script>
+</body>
+</html>
