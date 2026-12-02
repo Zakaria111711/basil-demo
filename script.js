@@ -153,7 +153,7 @@
     fab.addEventListener('animationend', function () { fab.classList.remove('pop'); });
     document.getElementById('cart-close').addEventListener('click', function () { setOpen(false); });
     scrim.addEventListener('click', function () { setOpen(false); });
-    document.getElementById('cart-clear').addEventListener('click', function () { cart = {}; save(); render(); document.getElementById('cart-close').focus(); });
+    document.getElementById('cart-clear').addEventListener('click', function () { if (!window.confirm(L(ui.clear_confirm))) return; cart = {}; save(); render(); document.getElementById('cart-close').focus(); });
     order.addEventListener('click', function (e) { if (order.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
     document.addEventListener('keydown', function (e) {
       if (!root.classList.contains('cart-open')) return;

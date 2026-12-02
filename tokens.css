@@ -65,6 +65,7 @@
   --ls-eyebrow:   0;
   --eyebrow-transform: none;
   --measure:      38em;       /* paragraph max-width */
+  --measure-wide: 46em;       /* menu rows on the home page */
 
   --font-display: var(--font-ar-display);
   --font-text:    var(--font-ar-text);
